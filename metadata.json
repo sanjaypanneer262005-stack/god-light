@@ -1,0 +1,6 @@
+{
+  "name": "GOD LIGHT",
+  "description": "Employee and Work Management System tracking daily tasks, project progress, file distribution, and performance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
